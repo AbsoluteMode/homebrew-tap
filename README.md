@@ -58,4 +58,4 @@ brew audit --cask --strict --online absolutemode/tap/whytap
 
 ## License
 
-[MIT](LICENSE)
+Starting with 2.3.1, the Whytap open-source core uses [Apache-2.0](https://github.com/AbsoluteMode/whytap/blob/v2.3.1/LICENSE). The Homebrew tap keeps its own [MIT license](LICENSE).
