@@ -1,6 +1,6 @@
 cask "whytap" do
-  version "2.3.1"
-  sha256 "351e62cd6f5f8fa9cd4e246f3c00421ffb5f01757f30a22cd742914b9def46ca"
+  version "2.3.2"
+  sha256 "ee7f715bc44da917e030fd6b560015060e413f3a3800660e08731f9744825f0d"
 
   url "https://github.com/AbsoluteMode/whytap/releases/download/v#{version}/Whytap-latest.dmg"
   name "Whytap"
